@@ -46,6 +46,9 @@ trynotchy.com does not include analytics or advertising scripts. Its playful
 royalty-free soundtrack begins only after the visitor opens the interactive
 notch, pauses when the page is hidden, and can always be muted. The short
 unlock chime is synthesized locally with the browser's Web Audio API.
+The hidden “Catch Notchy” game stores only its high score in the visitor's
+browser local storage. That score is not transmitted to Notchy or any third
+party and can be removed by clearing site data for trynotchy.com.
 
 The beta application collects only the fields shown on its form and stores
 them in a private file outside the public website directory on Notchy's IONOS
