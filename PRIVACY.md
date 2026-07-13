@@ -42,9 +42,16 @@ identifiers to these requests.
 
 ## Website
 
-trynotchy.com does not include analytics or advertising scripts. Its optional
-ambient soundtrack is synthesized locally with the browser's Web Audio API,
-starts only after a click, and pauses when the page is hidden.
+trynotchy.com does not include analytics or advertising scripts. Its playful
+royalty-free soundtrack begins only after the visitor opens the interactive
+notch, pauses when the page is hidden, and can always be muted. The short
+unlock chime is synthesized locally with the browser's Web Audio API.
+
+The beta application collects only the fields shown on its form and stores
+them in a private file outside the public website directory on Notchy's IONOS
+hosting. It deliberately does not retain the applicant's IP address. Beta
+application details are used only to select and contact testers and are
+deleted when no longer needed, no later than 12 months after submission.
 
 ## Support
 
