@@ -5,12 +5,22 @@
 1. Confirm your Mac is running macOS 14 or newer.
 2. Check the latest [release notes](https://github.com/TylerSilva58/Notchy-Releases/releases).
 3. Quit and reopen Notchy from its menu-bar icon.
-4. For Calendar, Bluetooth, or Reminders, check the matching permission under
-   **System Settings → Privacy & Security**.
+4. For Calendar, Bluetooth, Reminders, Camera Mirror, live EQ, global
+   shortcuts, or replacement system-control feedback, check the matching
+   permission under **System Settings → Privacy & Security**.
 
 If the problem remains, [open a support issue](https://github.com/TylerSilva58/Notchy-Releases/issues/new).
 Include your macOS version, Mac model, Notchy version, what you expected, and
 what happened.
+
+## Invite-only beta installation
+
+The private beta is ad-hoc signed and not Apple-notarized. macOS is expected to
+identify its developer as unknown. Invited testers should follow the bundled
+**READ ME FIRST** guide and approve that exact build through **System Settings
+→ Privacy & Security → Open Anyway**. Never disable Gatekeeper or paste a
+quarantine-removal command into Terminal. Managed work or school Macs may not
+permit the override.
 
 ## Protect your license
 

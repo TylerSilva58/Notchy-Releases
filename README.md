@@ -19,8 +19,10 @@ three Macs. It will include a seven-day full trial, lifetime app updates, no
 subscription, and a 14-day refund window.
 
 The current `v1.0.0` asset is a preserved legacy prerelease. It is unsigned
-and unnotarized; it is not the upcoming paid launch build. A signed and
-notarized download will replace it before checkout opens.
+and unnotarized; it is not the upcoming paid launch build. Invite-only beta
+candidates are distributed directly to selected testers with a checksum and
+installation guide. A signed and notarized download will replace the legacy
+asset before public checkout opens.
 
 - [Website](https://trynotchy.com/)
 - [Downloads and release notes](https://github.com/TylerSilva58/Notchy-Releases/releases)

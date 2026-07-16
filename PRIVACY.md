@@ -1,6 +1,6 @@
 # Notchy Privacy Notice
 
-Last updated: July 13, 2026
+Last updated: July 17, 2026
 
 Notchy is built without analytics, advertising SDKs, an advertising ID,
 behavioral tracking, or a Notchy account.
@@ -21,8 +21,21 @@ history, files, Calendar events, Reminders, media history, or Bluetooth data.
   user enables editing and explicitly chooses completion.
 - **Bluetooth:** reads connected headphone state and available battery data.
 - **Focus Filter:** receives only the Focus name configured by the user.
+- **Camera:** Camera Mirror displays a local mirrored preview only while the
+  user opens that tool. Notchy does not add a recording output, save frames,
+  or transmit camera data.
+- **Screen & System Audio:** the optional live Now Playing equalizer reads
+  short-lived system-audio samples to draw its bars. Samples are processed in
+  memory and are not recorded, stored, or uploaded.
+- **Accessibility:** when the user enables Notchy's replacement volume and
+  brightness feedback, Accessibility lets Notchy intercept only the relevant
+  system control keys so Apple's second HUD does not appear at the same time.
+- **Input Monitoring:** optional global key/tap shortcuts may require macOS
+  input permission. Trackpad and force-tap Labs controls are off by default.
+  Notchy does not log or store typed text.
 
-Notchy does not request Screen Recording, Accessibility, or Input Monitoring.
+Permissions are requested only for features that need them and can be removed
+at any time in System Settings. Notchy does not capture the screen.
 
 ## Network requests
 
@@ -31,6 +44,8 @@ Notchy does not request Screen Recording, Accessibility, or Input Monitoring.
   periodic validation, or deactivation. A returned customer email may be kept
   in the Keychain validation record so the app can identify the active
   purchase. Notchy does not operate its own license-account database.
+  Invite-only beta builds are fully unlocked and do not contact the license
+  service.
 - **Updates:** Notchy checks the public GitHub Releases API for a newer build.
   Updates are never installed without an explicit user action.
 - **Downloads initiated by the user:** opening a website, meeting link, or
