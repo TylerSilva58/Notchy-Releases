@@ -8,12 +8,12 @@ Official downloads, release notes, and customer support for
 [Notchy](https://trynotchy.com/), a Dynamic Island for your MacBook notch.
 
 <p align="center">
-  <img src="screenshots/media.png" width="820" alt="The Notchpad open on Media: track, artist, scrubber and transport controls over a violet glow">
+  <img src="screenshots/media.png" width="820" alt="The Notchpad open on Media: track, artist, scrubber and transport controls over a soft violet wash">
 </p>
 
 The notch stays black hardware until something happens. Then it widens to show
 it, and opens into the **Notchpad** when you click or hover: seventeen small
-tools, each with its own colour of light rising behind frosted cards.
+tools, each with its own quiet wash of colour behind frosted cards.
 
 ## What's in Notchy 1.8
 
